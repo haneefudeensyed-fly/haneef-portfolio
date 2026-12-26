@@ -173,3 +173,12 @@ body.night{
 #top,.skip:focus{background:#2f6664;color:#fff}
 .timeline article:before{background:#2f6664}
 @media(prefers-color-scheme:dark){ }
+
+
+/* Soft rounded corners for clickable and interactive elements */
+.btn,button{border-radius:14px}
+.cards article,.edu{border-radius:18px}
+.hero-quote{border-radius:18px}
+#top{border-radius:14px}
+.nav div a{border-radius:8px}
+@media(max-width:650px){.cards article,.edu{border-radius:16px}}
