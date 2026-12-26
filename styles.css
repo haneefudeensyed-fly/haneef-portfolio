@@ -127,3 +127,49 @@ header.scrolled{box-shadow:0 8px 28px #0000000c}
 @keyframes hero-in{from{opacity:0;transform:translateY(24px);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
 @media(max-width:650px){.hero-quote:hover{transform:none}.reveal-on-scroll{transform:translateY(14px)}}
 @media(prefers-reduced-motion:reduce){.reveal-on-scroll{opacity:1;transform:none}.hero h1{animation:none}}
+
+
+/* Refined colour palette: warm ivory, deep ink and muted teal */
+:root{
+ --bg:#f4f2ed;
+ --surface:#fffefa;
+ --ink:#18242d;
+ --muted:#68757d;
+ --line:#dcded9;
+ --lime:#2f6664;
+ --dark:#14232b;
+ --brass:#2f6664;
+ --brass-dark:#285956;
+}
+body{background:var(--bg);color:var(--ink)}
+body:before{opacity:.045}
+body.night{
+ --bg:#111b20;--surface:#1a292f;--ink:#f2f2ec;--muted:#b2bec0;
+ --line:#34464a;--dark:#0c1519;--lime:#8fc2b5;
+ --brass:#8fc2b5;--brass-dark:#a9d1c6
+}
+.logo span,h1 em,h2 em,.eyebrow,.meta,small{color:var(--brass-dark)}
+.scroll-progress{background:#2f6664}
+.hero-quote{border-color:#9bb6ad;box-shadow:12px 12px 0 #2f666415}
+.hero-quote .quote-mark,.hero-quote p{color:var(--brass-dark)}
+.btn{border-color:#2f6664}
+.btn:hover,.primary{background:#2f6664;color:#fff;border-color:#2f6664}
+.primary:hover{background:#244f4d;color:#fff}
+.actions>a:not(.btn){color:#2f6664}
+.nav div a.active{color:var(--brass-dark);position:relative}
+.nav div a.active:after{content:'';position:absolute;left:0;right:0;bottom:-8px;height:2px;background:currentColor}
+.cards article:hover{border-color:#83a79b;box-shadow:0 18px 40px #183c3414}
+.facts strong{color:var(--brass-dark)}
+.project{border-color:#42545a}
+.project b,.dark .eyebrow,.dark small,.dark .project b{color:#a9d1c6}
+.dark{background:#14232b;color:#f5f4ee}
+.dark .muted,.dark article p,.dark article li{color:#bdc8c7}
+.dark h2 em{color:#a9d1c6}
+.contact-links>a,.contact-links>div{border-color:#405158}
+.contact-links small{color:#b8c8c5}
+.contact-links .btn.primary{background:#8fc2b5;color:#102126;border-color:#8fc2b5}
+.contact-links .btn.primary:hover{background:#b0d7cd;color:#102126}
+.interest:hover{color:#2f6664}
+#top,.skip:focus{background:#2f6664;color:#fff}
+.timeline article:before{background:#2f6664}
+@media(prefers-color-scheme:dark){ }
