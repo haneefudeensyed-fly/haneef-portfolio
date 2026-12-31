@@ -1,21 +1,31 @@
 # Syed Haneefudeen — Portfolio
 
-Responsive single-page portfolio built with semantic HTML, CSS and vanilla JavaScript.
+A responsive, single-page professional portfolio built with semantic HTML, CSS and vanilla JavaScript.
 
-## Files
-- `index.html` — page structure and portfolio content
-- `styles.css` — responsive styling, dark theme and reduced-motion support
-- `script.js` — theme toggle, mobile navigation and back-to-top control
-- `assets/resume.pdf` — résumé download (add the PDF here)
+## Portfolio sections
+- Introduction and career direction
+- About and key experience highlights
+- Accounting, finance, technology and data skills
+- Student Assignment Tracker and Student Marks Portal projects
+- Work experience and education
+- Email, phone, LinkedIn and GitHub contact links
+
+## Project files
+- `index.html` — page content and structure
+- `styles.css` — responsive layout, navy/ivory/brass theme and dark mode
+- `script.js` — theme toggle, mobile navigation, scroll progress, active navigation and reveal effects
+- `assets/resume.pdf` — downloadable résumé
 - `assets/favicon.svg` — browser icon
+- `vercel.json` — security response headers
 
 ## Run locally
-Open `index.html` directly or use VS Code Live Server. No build step or package installation is required.
+Open `index.html` in a browser or use VS Code Live Server. No build step or package installation is required.
 
 ## Deploy
-**Vercel:** Import this repository, choose Other, and deploy from the root.
-**Netlify:** Import the repository; publish directory is the repository root and no build command is needed.
-**GitHub Pages:** Repository Settings → Pages → Deploy from a branch → `main` → `/(root)`.
+The project is deployed on Vercel from the `main` branch. It is a static site and does not require environment variables or a backend.
 
-## Before publishing
-Add `assets/resume.pdf` (the download link is already wired), and add verified public demo/GitHub links for the projects. Do not add unverified certifications or achievements.
+## Notes
+- The résumé download points to `assets/resume.pdf`.
+- The Student Marks Portal has a public live link and source repository.
+- The Student Assignment Tracker is described as a project; no public demo or source link is currently listed.
+- Do not add unverified certifications, achievements or proficiency ratings.
